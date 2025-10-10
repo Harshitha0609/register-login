@@ -8,7 +8,7 @@ connectToDatabase()
 var usreroute = require("./routes/register-route")
 
 app.use("/api/auth",usreroute)
-app.use(cor())
+app.use(cors())
 var PORT = process.env.PORT || 5000
 app.listen(PORT,()=>{
     console.log("The server is running");

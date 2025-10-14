@@ -46,4 +46,5 @@ var login = async(req,res)=>{
     },process.env.JSON_WEB_TOKEN,{expiresIn:"10m"})
     res.status(200).json({message : "login successful", token : generatedtoken})
 }
+
 module.exports= {register,login}

@@ -1,4 +1,5 @@
 var jwt = require("jsonwebtoken")
+
 var Middleware = (req,res,next)=>{
     console.log("the middleware is running")
     var headerAuth = req.headers["authorization"]

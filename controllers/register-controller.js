@@ -41,9 +41,9 @@ var login = async(req,res)=>{
     var generatedtoken = webtoken.sign({
         username : userthere._id,
         email : userthere.email,
-        role : userthere.password
+        role : userthere.role
 
-    },process.env.JSON_WEB_TOKEN,{expiresIn:"10m"})
+    },process.env.JSON_WEB_TOKEN,{expiresIn:"30m"})
     res.status(200).json({message : "login successful", token : generatedtoken})
 }
 

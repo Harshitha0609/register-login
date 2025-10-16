@@ -39,7 +39,7 @@ var login = async(req,res)=>{
         return res.status(400).json({mesage:"invalid username or password"})
     }
     var generatedtoken = webtoken.sign({
-        username : userthere._id,
+        username : userthere.username,
         email : userthere.email,
         role : userthere.role
 
